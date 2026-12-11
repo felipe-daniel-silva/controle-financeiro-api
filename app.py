@@ -1,3 +1,4 @@
-APP_VERSION = "1.0.0-dev"
+APP_VERSION = "0.1.0"
+
 if __name__ == "__main__":
     print("teste")
